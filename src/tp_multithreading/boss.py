@@ -18,7 +18,7 @@ class Boss(QueueClient):
 
 
 if __name__ == "__main__":
-    boss = Boss(n_tasks=5)
+    boss = Boss(n_tasks=10)
     boss.run()
     for t in boss.tasks:
         print(f"Task {t.identifier} (size={t.size}) solved in {t.time:.4f}s")
